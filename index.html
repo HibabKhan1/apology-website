@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<!-- floating visuals -->
+<div class="floating">
+  <img src="./assets/flower.png" class="petal p1">
+  <img src="./assets/flower.png" class="petal p2">
+  <img src="./assets/heart.png" class="petal p3">
+  <img src="./assets/flower.png" class="petal p4">
+  <img src="./assets/teddy.png" class="teddy">
+</div>
+
+<!-- ENVELOPE SCREEN -->
+<div id="envelope" class="center">
+  <img src="./assets/heart.png" class="heart">
+  <h2>Open this for you 💌</h2>
+  <button onclick="openEnvelope()">Open</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main" class="hidden">
+
+  <div class="card">
+    <h1>Hi ❤️</h1>
+    <p>I made something special for you 🥺</p>
+    <button onclick="start()">Start</button>
+  </div>
+
+  <div id="msg" class="card hidden">
+    <h2>I'm Sorry 💔</h2>
+    <p id="type"></p>
+    <button onclick="showGallery()">Our Memories 📸</button>
+  </div>
+
+  <div id="gallery" class="card hidden">
+    <h2>Memories 📸</h2>
+
+    <div class="grid">
+      <img src="./images/photo1.jpeg">
+      <img src="./images/photo2.jpeg">
+      <img src="./images/photo3.jpeg">
+      <img src="./images/photo4.jpeg">
+    </div>
+
+    <button onclick="showChoice()">Continue 🌸</button>
+  </div>
+
+  <div id="choice" class="card hidden">
+    <h2>Can you forgive me? 🥺</h2>
+
+    <button id="yes">Yes ❤️</button>
+    <button id="no">Not Yet 💔</button>
+  </div>
+
+  <div id="final" class="card hidden">
+    <h1>Thank You ❤️</h1>
+    <p>
+      I may have hurt you unintentionally, and I'm really sorry 🥺
+      You mean a lot to me. Please don't forget that ❤️
+    </p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

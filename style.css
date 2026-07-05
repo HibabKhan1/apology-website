@@ -1,0 +1,103 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ffe6f0,#e6f0ff);
+overflow-x:hidden;
+text-align:center;
+}
+
+/* hidden */
+.hidden{display:none}
+
+/* envelope center */
+.center{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* heart size FIXED */
+.heart{
+width:90px;
+animation:float 2s infinite;
+}
+
+/* cards */
+.card{
+background:white;
+max-width:500px;
+margin:20px auto;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* buttons */
+button{
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background:#ff4d88;
+color:white;
+margin-top:10px;
+cursor:pointer;
+}
+
+/* images */
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.grid img{
+width:100%;
+border-radius:10px;
+}
+
+/* floating images */
+.floating img{
+position:fixed;
+width:40px;
+opacity:0.8;
+z-index:1;
+}
+
+/* teddy */
+.teddy{
+position:fixed;
+bottom:10px;
+right:10px;
+width:70px;
+animation:bounce 2s infinite;
+}
+
+/* positions */
+.p1{left:10%;animation:fall 8s infinite;}
+.p2{left:30%;animation:fall 10s infinite;}
+.p3{left:60%;animation:fall 7s infinite;}
+.p4{left:80%;animation:fall 9s infinite;}
+
+/* animations */
+@keyframes fall{
+0%{transform:translateY(-100px)}
+100%{transform:translateY(110vh)}
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+}
+
+/* mobile fix */
+@media(max-width:600px){
+.card{width:90%}
+.grid{grid-template-columns:1fr}
+}
